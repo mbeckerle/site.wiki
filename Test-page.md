@@ -4,7 +4,10 @@ This is just testing
 
 An image:
 
-![540-27mbps-5G](https://github.com/user-attachments/assets/61677827-9eb1-4733-93b1-603b725bac57)
+<img src="https://github.com/user-attachments/assets/61677827-9eb1-4733-93b1-603b725bac57" width="200"/>
 
 A video:
+
+
+https://github.com/user-attachments/assets/137be0b5-6bad-4389-8704-ac64e632fa0d
 
