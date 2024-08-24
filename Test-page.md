@@ -9,5 +9,5 @@ An image:
 A video:
 
 
-https://github.com/user-attachments/assets/137be0b5-6bad-4389-8704-ac64e632fa0d
+<video src="https://github.com/user-attachments/assets/137be0b5-6bad-4389-8704-ac64e632fa0d" width="200"/>
 
