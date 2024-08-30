@@ -13,7 +13,7 @@ These are separate of course.
 
 So why doesn't every router support this? 
 
-I don't want to blame an ISP (in Falmouth, mostly that's Comcast/Xfinity) for poor performance if the problem is the local Wifi can't get a signal through my refrigerator to the wifi router? 
+I don't want to blame an ISP (in Falmouth, mostly that's Comcast/Xfinity) for poor performance if the problem is the local Wifi can't get a signal through, say, my refrigerator to the wifi router? 
 
 That is 100% separate from whether Comcast/Xfinity's connection is doing its job. 
 
