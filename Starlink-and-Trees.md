@@ -20,6 +20,8 @@ So SpaceX has really done something super cool with Starlink.
 Starlink is also NOT the same as the prior-gen _satellite internet_ providers: Viasat and HughesNet.
 
 Do NOT confuse Starlink Internet with Viasat or Hughes satellite Internet. 
+I have first hand experience of these as my daughter has HughesNet in Bracketville, TX, where there aren't good affordable internet options. 
+Trying to work remotely from her house doesn't work at all. It's unusable. (I end up using my T-mobile cell phone internet hotspot which works way better,  when it works that is.) 
 
 Hughes and Viasat need to come up with new stuff. 
 They'd better because their current offerings are based on [geosynchronous orbit](https://en.wikipedia.org/wiki/Geosynchronous_orbit) satellites. 
@@ -56,12 +58,13 @@ I figured I would plop this in my back yard and whoosh, super high-tech internet
 But, reality.... this antenna requires a 100 degree cone of open sky above it. 
 
 Now, my house is in the middle of a nice big lot, with a decent front and back lawn surrounding it. 
-After the lawn it's trees. 
+After the lawn it's mature trees. 
 
 Turns out, everyplace on my lawn, trees interfere with the cone of sky from the antenna. 
 They give you a cool phone app so you can see what the sky looks like from their antenna.
+I have a pretty big yard, so this was surprising to me. 
 
-The only place easy for me to get at, where I could get the starlink antenna to work:
+The only place where I could get the starlink antenna to work:
 
 <img src="https://private-user-images.githubusercontent.com/1524099/363365582-ba57eca0-07bf-4503-ac63-91703615db57.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjUwNjIzMTQsIm5iZiI6MTcyNTA2MjAxNCwicGF0aCI6Ii8xNTI0MDk5LzM2MzM2NTU4Mi1iYTU3ZWNhMC0wN2JmLTQ1MDMtYWM2My05MTcwMzYxNWRiNTcuanBnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MDgzMCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDA4MzBUMjM1MzM0WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MTFjMDdhMWE0YzM4ZGM4MTM3NmY3MzhkY2JiOWRjYWNmNjg5OGYyMmUzMmRkYzIxZTliOTYxZDY0OTc4MWMxNSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmYWN0b3JfaWQ9MCZrZXlfaWQ9MCZyZXBvX2lkPTAifQ.5OJ6ItCulQ9eAHNP9loco8-pEuDaFLXmJpGXgQBZMZI" width="400"/>
 
@@ -71,4 +74,20 @@ This works great. Here's the Starlink app showing me what it's view of the sky l
 
 <img src="https://private-user-images.githubusercontent.com/1524099/363366008-896efb5b-9df9-4b2a-ba8a-c21c4123f2d2.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjUwNjI1MDcsIm5iZiI6MTcyNTA2MjIwNywicGF0aCI6Ii8xNTI0MDk5LzM2MzM2NjAwOC04OTZlZmI1Yi05ZGY5LTRiMmEtYmE4YS1jMjFjNDEyM2YyZDIuanBnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MDgzMCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDA4MzBUMjM1NjQ3WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9N2ZjNjMxYzE3YjVkMTlkYzM0MWQzMjliZDkxNjdmNzI1YTY3YjNlY2YzZDZiZTQzOGMzMGQxMDQxZjU0NTY4YiZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmYWN0b3JfaWQ9MCZrZXlfaWQ9MCZyZXBvX2lkPTAifQ.DsENQn3P2rbA7TwndqDckbQMiTA_uLyL23lAec8fM0s" width="200"/>
 
+And, it really did work well. 200-ish mbps down, 25-ish up. Reliable clean signal. 
 
+<img src="https://private-user-images.githubusercontent.com/1524099/363349617-eef478b5-041e-4bc6-86e4-ff5edc71240c.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjUwNTgxNDgsIm5iZiI6MTcyNTA1Nzg0OCwicGF0aCI6Ii8xNTI0MDk5LzM2MzM0OTYxNy1lZWY0NzhiNS0wNDFlLTRiYzYtODZlNC1mZjVlZGM3MTI0MGMuanBnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MDgzMCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDA4MzBUMjI0NDA4WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9YWE3YjRjZjBiNTE3OWIxOGM0MzZmMjhjMDA1NjRlNWUyYTU0ZmFkODFiYWFhOGZjMzJiMTQ5NGVhMWQ1MTVmNiZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmYWN0b3JfaWQ9MCZrZXlfaWQ9MCZyZXBvX2lkPTAifQ.qE_pqoghTENGDMoR_sPcr2q08HiDMmT4zAlEL0CFYI8" width="200"/>
+
+Pretty cool. But... here's the rub:
+
+I don't want to put it on my roof.
+
+I am too old to be on my roof using ladders. I don't want to be calling people to check on my starlink antenna on my roof. 
+Maintaining a house is costly enough. 
+Plus, it would need to be mounted, which means screwing something into my roof or house as a mounting pole/bracket.
+
+For some people this would be ok. If you live out west and have few trees around, sure. If you are willing to put it up on your roof. Ok. 
+
+It's still expensive at $90/month as internet goes, but for high quality service maybe that's ok. 
+
+But if you don't want to put something on your roof then Starlink is just not going to be viable if you have trees around. 
