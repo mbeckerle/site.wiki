@@ -48,9 +48,13 @@ I get 85+Mbps down, and 9.5Mbps up.
 
 So much for having to be only 1000 feet from the tower, with clear line of sight.
 
-For comparison then, I moved the T-Mobile gateway up to a more sensible location in my house. Here's the ongoing video about that:
+For comparison then, I moved the T-Mobile gateway up to a more sensible location in my house. Still behind the TV set on the first floor, but the room does have windows. Here's the ongoing video about that:
 
 https://private-user-images.githubusercontent.com/1524099/363384772-9d7ab6a9-ea16-4d06-8b0f-b2e4baf928be.mp4
+
+Here's the conclusion:
+
+<img src="https://private-user-images.githubusercontent.com/1524099/363387558-dc86fd3e-fb06-4b42-be7a-0bf123b0d722.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjUwNzY5NDMsIm5iZiI6MTcyNTA3NjY0MywicGF0aCI6Ii8xNTI0MDk5LzM2MzM4NzU1OC1kYzg2ZmQzZS1mYjA2LTRiNDItYmU3YS0wYmYxMjNiMGQ3MjIuanBnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MDgzMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDA4MzFUMDM1NzIzWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ZjE2MmE3MjIwYjMzODY0ZDVjODI2YzUxYjE5YTU0MDY5ZTQ2YjMxNzE3Nzc4ZjljYzg0OGMzNWQwOWNkMDQyMiZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmYWN0b3JfaWQ9MCZrZXlfaWQ9MCZyZXBvX2lkPTAifQ.boIz_8NT0EgoSuyF3WsZBtN0otyRNSS4J15jZpdhI3I" width="300"/>
 
 
 
