@@ -1,4 +1,4 @@
-So I did a free trial of [Starlink](http://starlink.com), which is very cool low-orbit satellite Internet. Won't solve everyone's internet problems here in New England because well, ah,... trees!. But still,... very cool.
+So I did a free trial of [Starlink](http://starlink.com), which is very cool low-orbit satellite Internet. Won't solve everyone's internet problems here in New England because well, ah,... [trees](https://github.com/mbeckerle/site/wiki/Starlink-versus-Trees)!. But still,... very cool.
 
 The absolutely best thing I found about Starlink is that their router has a feature that nobody else's has right now.
 
