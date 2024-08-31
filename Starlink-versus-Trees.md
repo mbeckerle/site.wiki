@@ -14,16 +14,16 @@ Whoa.
 These satellites aren't just following perfect circles around the earth mind you. 
 They're wobbling all over the place due to the earth's gravity field having all sorts of anomalies in it. 
 (Falmouth's own [Carl Bowin](https://www.google.com/search?=Carl+Bowin+Gravity+anomaly&rlz=1C1GCEA_enUS1056US1056&oq=Carl+Bowin+Gravity+anomaly&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIJCAEQIRgKGKABMgkIAhAhGAoYoAEyCQgDECEYChigATIJCAQQIRgKGKAB0gEIODkxMGowajeoAgiwAgE&sourceid=chrome&ie=UTF-8) was among the first to study this gravity anomaly stuff. Hi Carl!)
+So while 6000 is a lot of satellites, they're still far apart, bouncing around a bit, and yet they can aim lasers from one and reliably hit another one, or several (they have 4 lasers each). I would not have thought this would be possible.  
 
 So SpaceX has really done something super cool with Starlink.
 
-### Not just another _Satellite Internet_ company
+### What about those other _Satellite Internet_ companies?
 
 Starlink is also NOT the same as the prior-gen _satellite internet_ providers: Viasat and HughesNet.
 
-Do NOT confuse Starlink Internet with Viasat or Hughes satellite Internet. 
-I have first hand experience of these as my daughter has HughesNet in Bracketville, TX, where there aren't good affordable internet options. 
-Trying to work remotely from her house doesn't work at all. It's unusable. (I end up using my T-mobile cell phone internet hotspot which works way better,  when it works that is.) 
+I have first hand experience of these as my daughter has HughesNet in southern TX, the Rio Grande valley, where there aren't good affordable internet options. 
+Trying to work remotely from her house doesn't work at all. It's unusable. (I end up using my T-Mobile cell phone internet hotspot which works way better,  when it works that is.) 
 
 Hughes and Viasat need to come up with new stuff. 
 They'd better because their current offerings are based on [geosynchronous orbit](https://en.wikipedia.org/wiki/Geosynchronous_orbit) satellites. 
@@ -32,12 +32,14 @@ Those are very far from the earth.
 That matters because even at the speed of light distances like that take noticeable time. 
 
 You click on the internet, or say something into your Zoom conference, and the signal goes 22236 miles up, 22236 miles back down, and that's if you are directly under the satellite and at the equator.
-Then your packet is at the Viasat ground station. Now it hits the regular internet. 
+Then your internet packet is at the satellite ground station where it hits the regular terrestrial internet. 
 But the speed of light is 186,000 miles per second, and 44,472 miles to the satellite and back is not quite 1/4 of a second delay. 
-This is way too much delay for any sort of reasonable Internet access. 
-Plus, getting satellites up to geosynchronous orbit is not easy, so there aren't very many of them.
+This is way too much delay for any sort of reasonable Internet access. We want 30ms delay, not 250ms. 
+Plus, boosting satellites up to geosynchronous orbit is not easy, so there aren't very many of them.
 So all their customers' internet bandwidth is going to/from just a small handful of satellites. 
-They have 12 total, 4 are over the United States. 
+They have 12 total (not a typo. 12), 4 are over the United States. Everyone in the USA sharing those.
+
+And on top of this, you have to mount a dish antenna on your house.
 
 ### Starlink is entirely different
 
