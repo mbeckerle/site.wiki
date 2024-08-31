@@ -1,6 +1,6 @@
 I trialed Starlink for 30 days.
 
-Starlink is one of the very coolest pieces of technology I've seen in a long time. 
+Starlink costs $90/month now, and it is one of the very coolest pieces of technology I've seen in a long time. 
 
 6000+ low earth orbit satellites. 
 which use [solar energy driven ion thrusters](https://x.com/SpaceX/status/1629948869239873538?s=20)
