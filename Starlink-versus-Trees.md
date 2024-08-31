@@ -17,6 +17,8 @@ They're wobbling all over the place due to the earth's gravity field having all 
 
 So SpaceX has really done something super cool with Starlink.
 
+### Not just another _Satellite Internet_ company
+
 Starlink is also NOT the same as the prior-gen _satellite internet_ providers: Viasat and HughesNet.
 
 Do NOT confuse Starlink Internet with Viasat or Hughes satellite Internet. 
@@ -37,6 +39,8 @@ Plus, getting satellites up to geosynchronous orbit is not easy, so there aren't
 So all their customers' internet bandwidth is going to/from just a small handful of satellites. 
 They have 12 total, 4 are over the United States. 
 
+### Starlink is entirely different
+
 Starlink uses 6000-ish very low orbit satellites. They are at most a few hundred miles up. 
 Let's say 350 miles. So 700 round trip. That's 3.7 milliseconds by my calculations,
 which is a negligible as a fraction of the amount of time it takes 
@@ -48,7 +52,7 @@ The [packet loss tests](https://packetlosstest.com/) are also clean.
 
 That is, so long as you deal with the big Starlink problem: *_Trees_*.
 
-# TREES
+## Trees vs. Rooftops
 
 Starlink comes with a nice flat white antenna:
 
@@ -58,11 +62,12 @@ I figured I would plop this in my back yard and whoosh, super high-tech internet
 But, reality.... this antenna requires a 100 degree cone of open sky above it. 
 
 Now, my house is in the middle of a nice big lot, with a decent front and back lawn surrounding it. 
-After the lawn it's mature trees. 
+After the lawn it's mature trees. Should be no problem right?
 
 Turns out, everyplace on my lawn, trees interfere with the cone of sky from the antenna. 
-They give you a cool phone app so you can see what the sky looks like from their antenna.
-I have a pretty big yard, so this was surprising to me. 
+Starlink comes with a cool phone app so you can see what the sky looks like from their antenna.
+I have a pretty big yard, so this was surprising to me. Everyplace I tried it, big sections of sky
+were blocked by trees.
 
 The only place where I could get the starlink antenna to work:
 
@@ -86,8 +91,10 @@ I am too old to be on my roof using ladders. I don't want to be calling people t
 Maintaining a house is costly enough. 
 Plus, it would need to be mounted, which means screwing something into my roof or house as a mounting pole/bracket.
 
-For some people this would be ok. If you live out west and have few trees around, sure. If you are willing to put it up on your roof. Ok. 
+For some people this would be ok. If you live out west and have few trees around, sure. If you are willing to put it up on your roof great. 
 
-It's still expensive at $90/month as internet goes, but for high quality service maybe that's ok. 
+It's still expensive at $90/month as internet goes, but for high quality service if you have no other choices, maybe that's ok. 
 
 But if you don't want to put something on your roof then Starlink is just not going to be viable if you have trees around. 
+
+I returned it and got my money back. 
