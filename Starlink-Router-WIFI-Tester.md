@@ -9,23 +9,23 @@ Check it out and see how on the left is the wifi speed, on the right, the satell
 
 <img src="https://private-user-images.githubusercontent.com/1524099/363349617-eef478b5-041e-4bc6-86e4-ff5edc71240c.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjUwNTgxNDgsIm5iZiI6MTcyNTA1Nzg0OCwicGF0aCI6Ii8xNTI0MDk5LzM2MzM0OTYxNy1lZWY0NzhiNS0wNDFlLTRiYzYtODZlNC1mZjVlZGM3MTI0MGMuanBnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MDgzMCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDA4MzBUMjI0NDA4WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9YWE3YjRjZjBiNTE3OWIxOGM0MzZmMjhjMDA1NjRlNWUyYTU0ZmFkODFiYWFhOGZjMzJiMTQ5NGVhMWQ1MTVmNiZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmYWN0b3JfaWQ9MCZrZXlfaWQ9MCZyZXBvX2lkPTAifQ.qE_pqoghTENGDMoR_sPcr2q08HiDMmT4zAlEL0CFYI8" width="300"/>
 
-These are separate of course. 
+These two measurements should be kept separate.  
 
-So why doesn't every router support this? 
+So why doesn't every router support this? They really should.
 
-I don't want to blame an ISP (in Falmouth, mostly that's Comcast/Xfinity) for poor performance if the problem is the local Wifi can't get a signal through, say, my refrigerator to the wifi router? 
+The problem this would solve is this one: I don't want to blame an ISP (in Falmouth, mostly that's Comcast/Xfinity) for poor performance if the problem is my home's local Wifi can't get a signal through, say, my refrigerator on the way to/from the wifi router? 
 
-That is 100% separate from whether Comcast/Xfinity's connection is doing its job. 
+My house Wifi is 100% separate from whether Comcast/Xfinity's connection is doing its job. 
 
-So ... why don't all routers have this? Why don't we all have a way to test this?
+So ... why don't all routers have this? Why don't we all have a way to test this? I don't know. This was the first time I had seen this. 
 
-Starlink's router (and associated phone app) also has this cool feature which lets me walk around my house, patio, driveway, etc. and it creates a graphic showing how strong the local wifi connection is from the phone to the Starlink router, which was smack dab in the middle of my house. 
+Starlink's router (and associated phone app) also has this cool feature which lets me walk around my house, patio, driveway, etc. and it creates a graphic showing how strong the local wifi connection is from the phone to the Starlink router, which was positioned smack dab in the middle of my house. 
 
 Here's what that looked like:
 
 <img src="https://private-user-images.githubusercontent.com/1524099/363349069-d1f7ec21-a104-47d8-b6b2-87c8b4727dc2.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjUwNTc3OTksIm5iZiI6MTcyNTA1NzQ5OSwicGF0aCI6Ii8xNTI0MDk5LzM2MzM0OTA2OS1kMWY3ZWMyMS1hMTA0LTQ3ZDgtYjZiMi04N2M4YjQ3MjdkYzIuanBnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MDgzMCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDA4MzBUMjIzODE5WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ZDEyODBmNTFlNWZmYjFiZWUxN2EyNTdmMjY0NzJlNGIxMGQ0MTU1OTMxMTk2MjIwNGI0N2I3ZTU0YWEyNzViYyZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmYWN0b3JfaWQ9MCZrZXlfaWQ9MCZyZXBvX2lkPTAifQ.Pdj6qqsHuChG4YC0PuyAVTq7GoONdDG-pvYcL_IbvX4" width="300"/>
 
-Ok, so no green at all, even when I was standing right next to the router. So this needs some work, but the concept is amazing!
+Ok, so no green spots at all on that graphic, even when I was standing right next to the router. So this needs some work, but the concept is amazing!
 
-I'll talk about Starlink more generally in a separate article.
+I'll talk about Starlink more generally in a separate article: [[Starlink versus Trees]].
 
