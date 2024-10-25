@@ -27,7 +27,7 @@ On the way out of the MLP Board meeting on July 6 2024, it was foggy, so I decid
 Ignoring those uplink speeds for a second, these are impressive speeds. In fog. 
 
 So a few things this brings to mind.
-First, this is fast enough to be a home internet connection. Even those uplink speeds are enough (Zoom says uplink needs about 2Mbps).
+First, this is fast enough to be a home internet connection. Even those uplink speeds are enough (Zoom says uplink needs only about 2M bits per second).
 Second. This is *_free_*. I pay nothing extra for this. It comes with the mobile phone. 
 
 The almost scary thought is this: What if the incremental cost of Internet in the future is *_zero_*? Not $75/month, not $30/month. Zero.
